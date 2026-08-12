@@ -11,7 +11,15 @@ in the MONGO_URI variable below.
 from pymongo import MongoClient
 from datetime import datetime
 
+"""
+Handles saving and querying processed contract data in MongoDB.
+
+Use MongoDB Atlas and store the connection string in the MONGO_URI
+environment variable. Do not put the MongoDB password directly in this file.
+"""
+
 import os
+from pymongo import MongoClient
 
 MONGO_URI = os.getenv("MONGO_URI")
 DB_NAME = "legal_doc_analyzer"
