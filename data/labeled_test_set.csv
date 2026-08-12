@@ -1,0 +1,8 @@
+paragraph,true_labels
+"Either party may terminate this Agreement upon 30 days written notice to the other party.",Termination
+"Each party agrees to indemnify and hold harmless the other party from any claims arising out of breach of this Agreement.",Indemnity
+"Both parties agree to keep all proprietary information confidential and shall not disclose it to third parties.",Confidentiality
+"The Lessee shall pay $50,000 within 30 days of receiving the invoice from the Lessor.",Payment
+"In no event shall either party's liability exceed the total fees paid under this Agreement.",Liability
+"This Agreement shall be governed by and construed in accordance with the laws of the State of New York.",Governing Law
+"The Company may terminate this Agreement immediately without notice if the Client fails to make payment.",Termination;Payment
